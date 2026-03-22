@@ -1,0 +1,14 @@
+{
+  "name": "plagiarismchecker289",
+  "compatibility_date": "2025-04-01",
+  "main": "./worker/index.ts",
+  "assets": {
+    "not_found_handling": "single-page-application"
+  },
+  "kv_namespaces": [
+    {
+      "binding": "CACHE",
+      "id": "5b5ea5f624bc4a13b7a785e7cf59c762"
+    }
+  ]
+}
